@@ -1,0 +1,15 @@
+C:\Proyectos\Demo\SOLID\SOLID\bin\Debug\net8.0\SOLID.exe
+C:\Proyectos\Demo\SOLID\SOLID\bin\Debug\net8.0\SOLID.deps.json
+C:\Proyectos\Demo\SOLID\SOLID\bin\Debug\net8.0\SOLID.runtimeconfig.json
+C:\Proyectos\Demo\SOLID\SOLID\bin\Debug\net8.0\SOLID.dll
+C:\Proyectos\Demo\SOLID\SOLID\bin\Debug\net8.0\SOLID.pdb
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.AssemblyInfoInputs.cache
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.AssemblyInfo.cs
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.csproj.CoreCompileInputs.cache
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.sourcelink.json
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.dll
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\refint\SOLID.dll
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.pdb
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\SOLID.genruntimeconfig.cache
+C:\Proyectos\Demo\SOLID\SOLID\obj\Debug\net8.0\ref\SOLID.dll
